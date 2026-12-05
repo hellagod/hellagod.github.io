@@ -1,1 +1,0 @@
-@layer components{.home-page{inline-size:100%}.home-page:has(.site-catalog[data-expanded=true]){--hero-active-opacity:1}.home-page [data-panel-content=korma]{padding-block-end:var(--korma-details-bottom)}}
